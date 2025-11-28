@@ -1,0 +1,79 @@
+{
+  "info": {
+    "name": "Demo API - Users & Products",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Users - Create",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "url": {"raw": "http://localhost:8080/api/users", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","users"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Alice\",\n  \"email\": \"alice@example.com\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Users - List All",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:8080/api/users", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","users"]}}
+    },
+    {
+      "name": "Users - Get by Id",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:8080/api/users/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","users","1"]}}
+    },
+    {
+      "name": "Users - Update",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "url": {"raw": "http://localhost:8080/api/users/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","users","1"]},
+        "body": {"mode": "raw", "raw": "{\n  \"name\": \"Alice Updated\",\n  \"email\": \"alice.updated@example.com\"\n}"}
+      }
+    },
+    {
+      "name": "Users - Delete",
+      "request": {"method": "DELETE", "url": {"raw": "http://localhost:8080/api/users/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","users","1"]}}
+    },
+    {
+      "name": "Products - Create",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "url": {"raw": "http://localhost:8080/api/products", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","products"]},
+        "body": {"mode": "raw", "raw": "{\n  \"name\": \"Keyboard\",\n  \"price\": 199.90\n}"}
+      }
+    },
+    {
+      "name": "Products - List All",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:8080/api/products", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","products"]}}
+    },
+    {
+      "name": "Products - Get by Id",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:8080/api/products/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","products","1"]}}
+    },
+    {
+      "name": "Products - Update",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "url": {"raw": "http://localhost:8080/api/products/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","products","1"]},
+        "body": {"mode": "raw", "raw": "{\n  \"name\": \"Keyboard Pro\",\n  \"price\": 249.90\n}"}
+      }
+    },
+    {
+      "name": "Products - Delete",
+      "request": {"method": "DELETE", "url": {"raw": "http://localhost:8080/api/products/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","products","1"]}}
+    }
+  ]
+}
